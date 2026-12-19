@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d5e2e5"/>
+      <stop offset="65%" stop-color="#cad9dd"/>
+      <stop offset="100%" stop-color="#bfd0d5"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bccad0"/>
+      <stop offset="100%" stop-color="#adbdc3"/>
+    </linearGradient>
+    <linearGradient id="midFoliage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9cb578"/>
+      <stop offset="100%" stop-color="#8da769"/>
+    </linearGradient>
+    <linearGradient id="foreGround" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#849b63"/>
+      <stop offset="45%" stop-color="#7c915b"/>
+      <stop offset="100%" stop-color="#738753"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Misty pale blue-gray sky -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+
+  <!-- Distant twin rounded mountain peaks + subtle center peak (symmetric & seamless at x=0/1600) -->
+  <path
+    d="M0,340
+       C90,320 185,290 235,258
+       C258,244 278,248 298,268
+       C365,335 450,415 560,445
+       L720,448 L800,420 L880,448 L1040,445
+       C1150,415 1235,335 1302,268
+       C1322,248 1342,244 1365,258
+       C1415,290 1510,320 1600,340
+       L1600,900 L0,900 Z"
+    fill="url(#mountain)"
+    stroke="#a3b4ba"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Midground spiky foliage & palm silhouettes (lighter sage-olive with thin dark-sage outline) -->
+  <path
+    d="M0,365
+       L42,352 L92,332 L62,374 L125,360 L86,392 L138,395 L112,418
+       L158,402 L144,432 L182,400 L198,428
+       L212,402 L240,382 L268,402 L264,424 L298,400 L318,430
+       L342,395 L368,415 L395,428
+       L428,425 L432,406 L406,396 L432,390 L414,376 L440,382 L442,368 L452,382 L478,376 L460,390 L486,396 L460,406 L464,428
+       L502,422 L516,442 L548,425 L568,442 L600,424 L622,442 L652,428 L674,442 L704,428 L724,445 L756,434 L778,448 L800,442
+       L822,448 L844,434 L876,445 L896,428 L926,442 L948,428 L978,442 L1000,424 L1032,442 L1052,425 L1084,442 L1098,422
+       L1136,428 L1140,406 L1114,396 L1140,390 L1122,376 L1148,382 L1150,368 L1160,382 L1186,376 L1168,390 L1194,396 L1168,406 L1172,425
+       L1205,428 L1232,415 L1258,395 L1282,430 L1302,400 L1336,424 L1332,402 L1360,382 L1388,402 L1402,428
+       L1418,400 L1456,432 L1442,402 L1488,418 L1462,395 L1514,392 L1475,360 L1538,374 L1508,332 L1558,352 L1600,365
+       L1600,900 L0,900 Z"
+    fill="url(#midFoliage)"
+    stroke="#71885a"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+
+  <!-- Foreground spiky foliage sweep & solid olive ground -->
+  <path
+    d="M0,442
+       L48,425 L36,460 L98,442 L64,485 L126,482 L94,518
+       L158,502 L190,468 L218,508 L266,486 L236,534 L292,518 L270,564
+       L334,536 L354,492 L386,524 L424,490 L446,534 L488,506 L464,554
+       L514,562 L548,538 L586,562 L620,534 L658,560 L692,528 L724,552 L752,514 L784,548 L800,540
+       L816,548 L848,514 L876,552 L908,528 L942,560 L980,534 L1014,562 L1052,538 L1086,562
+       L1136,554 L1112,506 L1154,534 L1176,490 L1214,524 L1246,492 L1266,536
+       L1330,564 L1308,518 L1364,534 L1334,486 L1382,508 L1410,468 L1442,502
+       L1506,518 L1474,482 L1536,485 L1502,442 L1564,460 L1552,425 L1600,442
+       L1600,900 L0,900 Z"
+    fill="url(#foreGround)"
+    stroke="#627747"
+    stroke-width="2.5"
+    stroke-linejoin="round"
+  />
+</svg>

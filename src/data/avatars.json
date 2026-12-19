@@ -1,0 +1,72 @@
+{
+  "shared": {
+    "baseWidth": 32,
+    "baseHeight": 48,
+    "outline": "#141619",
+    "outlineWidth": 2,
+    "skin": "#d9a98b",
+    "beard": "#362b23",
+    "brow": "#36251b",
+    "teeth": "#ffffff",
+    "helmetHighlight": "#889a6a",
+    "vestPouch": "#5b6066",
+    "vestHighlight": "#838990",
+    "boot": "#6e7277",
+    "bootHighlight": "#8c9197",
+    "bootSole": "#35393e",
+    "thrusterPlate": "#26292e",
+    "thrusterNozzle": "#f97316",
+    "flameOuter": "#f97316",
+    "flameInner": "#fde047",
+    "glove": "#4a4e54",
+    "gloveShadow": "#35383d",
+    "gunDark": "#2f353d",
+    "gunLight": "#9ca3af",
+    "eyeWhite": "#ffffff",
+    "hurtFlashColor": "#ffffff"
+  },
+  "palettes": [
+    {
+      "name": "punch",
+      "cap": "#5f6e44",
+      "vest": "#6c7177",
+      "shirt": "#5d6b42",
+      "pants": "#586640"
+    },
+    {
+      "name": "Ash",
+      "cap": "#64748b",
+      "vest": "#334155",
+      "shirt": "#708090",
+      "pants": "#334155"
+    },
+    {
+      "name": "Moss",
+      "cap": "#4d7c0f",
+      "vest": "#52525b",
+      "shirt": "#3f6212",
+      "pants": "#365314"
+    },
+    {
+      "name": "Plum",
+      "cap": "#9333ea",
+      "vest": "#4b5563",
+      "shirt": "#6b21a8",
+      "pants": "#3b0764"
+    },
+    {
+      "name": "Sandy",
+      "cap": "#b45309",
+      "vest": "#57534e",
+      "shirt": "#92400e",
+      "pants": "#78350f"
+    },
+    {
+      "name": "Frost",
+      "cap": "#0284c7",
+      "vest": "#475569",
+      "shirt": "#0369a1",
+      "pants": "#0c4a6e"
+    }
+  ]
+}

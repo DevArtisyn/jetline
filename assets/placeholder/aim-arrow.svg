@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <!-- Tapered directional aim arrow pointing +X (0 rad), matching HUD arrow silhouette -->
+  <polygon
+    points="25,14 14,5 14,10 6,10 3,14 6,18 14,18 14,23"
+    fill="#f59e0b"
+    stroke="#141619"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="21,14 15,9.2 15,12 7.5,12 6,14 7.5,16 15,16 15,18.8"
+    fill="#fde047"
+  />
+</svg>
